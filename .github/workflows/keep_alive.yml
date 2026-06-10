@@ -1,0 +1,18 @@
+name: Keep Streamlit App Awake
+
+on:
+  schedule:
+    # Menjalankan setiap jam (Menit ke-0)
+    # Anda bisa mengatur frekuensi di sini (format Cron)
+    - cron: "0 * * * *"
+  workflow_dispatch: # Memungkinkan menjalankan manual dari tab Actions
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Streamlit App
+        run: |
+          # GANTI URL DI BAWAH INI DENGAN URL STREAMLIT ANDA
+          curl -s https://mental-health-detect.streamlit.app/ > /dev/null
+          echo "App pinged successfully at $(date)"
