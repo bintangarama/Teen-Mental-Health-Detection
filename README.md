@@ -2,6 +2,10 @@
 
 > Mini Project Data Mining — Deteksi risiko depresi pada remaja berbasis pola penggunaan media sosial dan indikator psikologis menggunakan algoritma **Decision Tree Classifier**.
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://mental-health-detect.streamlit.app/)
+
+🔗 **Live Demo:** [https://mental-health-detect.streamlit.app/](https://mental-health-detect.streamlit.app/)
+
 ---
 
 ## 📋 Deskripsi Proyek
